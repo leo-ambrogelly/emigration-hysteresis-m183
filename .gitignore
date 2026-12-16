@@ -1,0 +1,4 @@
+.julia_depot/
+validation/
+*.log
+.DS_Store

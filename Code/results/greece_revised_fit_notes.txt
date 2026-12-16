@@ -1,0 +1,15 @@
+Conditional calibration, not a uniquely estimated Greece parameter vector.
+N=wF=1. Only W=wB-c is specified; wB and c are not separately identified.
+The revised model has no unemployment or inactivity state.
+Employment is a domestic F+I proxy; emigration is an all-person gross-flow proxy.
+Employment residual scale: 0.05
+Emigration residual scale: 0.01 per year
+Monthly employment and annual emigration receive equal weight after within-series averaging.
+Annual employment is diagnostic and is not a separate objective series.
+ODE solver: Vern9 without saveat; objective reltol=1e-11 and abstol=1e-13.
+Feasibility uses a 0.01-year trajectory grid and Brent refinement around local wage minima.
+Minimum accepted net formal wage: 1.0e-5
+Search uses a full-bound grid, deterministic zoom, and local Nelder-Mead polishing.
+Best-found profiles are not certified global optima; coordinate checks are local diagnostics.
+The 2014-2016 holdout is retrospective validation with a fixed crisis chronology, not a real-time forecast.
+Crisis window: onset=6.333333333333333, ramp=1.0, acute_end=9.75, recovery_end=14.625

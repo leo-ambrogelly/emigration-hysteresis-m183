@@ -1,0 +1,208 @@
+Paper reproduction verification
+Julia version: 1.13.4
+Architecture: aarch64
+Checks passed: 201
+Checks failed: 0
+
+status	check	actual	expected	tolerance
+PASS	Nonempty figure: greek_emigration_series.pdf	7679	> 1024 bytes	not applicable
+PASS	Nonempty figure: greek_emigration_series.svg	24014	> 1024 bytes	not applicable
+PASS	Nonempty figure: greek_emigration_series.png	31955	> 1024 bytes	not applicable
+PASS	Nonempty figure: revised_bifurcation/revised_FI_phase_planes.pdf	68404	> 1024 bytes	not applicable
+PASS	Nonempty figure: revised_bifurcation/revised_FI_phase_planes.svg	830189	> 1024 bytes	not applicable
+PASS	Nonempty figure: revised_bifurcation/revised_FI_phase_planes.png	203706	> 1024 bytes	not applicable
+PASS	Nonempty figure: revised_bifurcation/revised_FB_phase_planes.pdf	80040	> 1024 bytes	not applicable
+PASS	Nonempty figure: revised_bifurcation/revised_FB_phase_planes.svg	923454	> 1024 bytes	not applicable
+PASS	Nonempty figure: revised_bifurcation/revised_FB_phase_planes.png	233073	> 1024 bytes	not applicable
+PASS	Nonempty figure: revised_bifurcation/revised_solution.pdf	67025	> 1024 bytes	not applicable
+PASS	Nonempty figure: revised_bifurcation/revised_solution.svg	227183	> 1024 bytes	not applicable
+PASS	Nonempty figure: greece_base_fitted_outcomes.pdf	27566	> 1024 bytes	not applicable
+PASS	Nonempty figure: greece_base_fitted_outcomes.svg	126824	> 1024 bytes	not applicable
+PASS	Nonempty figure: greece_base_fitted_FI_phase_plane.pdf	21579	> 1024 bytes	not applicable
+PASS	Nonempty figure: greece_base_fitted_FI_phase_plane.svg	193129	> 1024 bytes	not applicable
+PASS	Nonempty figure: greece_base_fitted_FB_phase_plane.pdf	24720	> 1024 bytes	not applicable
+PASS	Nonempty figure: greece_base_fitted_FB_phase_plane.svg	241621	> 1024 bytes	not applicable
+PASS	Nonempty figure: revised_bifurcation/revised_bifurcation_R.svg	140418	> 1024 bytes	not applicable
+PASS	Nonempty figure: revised_bifurcation/revised_bifurcation_R.pdf	12564	> 1024 bytes	not applicable
+PASS	Nonempty figure: revised_bifurcation/revised_bifurcation_R_I.svg	139418	> 1024 bytes	not applicable
+PASS	Nonempty figure: revised_bifurcation/revised_bifurcation_R_I.pdf	12461	> 1024 bytes	not applicable
+PASS	Nonempty figure: revised_bifurcation/revised_bifurcation_R_B.svg	140425	> 1024 bytes	not applicable
+PASS	Nonempty figure: revised_bifurcation/revised_bifurcation_R_B.pdf	12605	> 1024 bytes	not applicable
+PASS	Nonempty figure: revised_bifurcation/revised_bifurcation_J.svg	249705	> 1024 bytes	not applicable
+PASS	Nonempty figure: revised_bifurcation/revised_bifurcation_J.pdf	17710	> 1024 bytes	not applicable
+PASS	Nonempty figure: revised_bifurcation/revised_bifurcation_J_I.svg	250833	> 1024 bytes	not applicable
+PASS	Nonempty figure: revised_bifurcation/revised_bifurcation_J_I.pdf	18425	> 1024 bytes	not applicable
+PASS	Nonempty figure: revised_bifurcation/revised_bifurcation_J_B.svg	249848	> 1024 bytes	not applicable
+PASS	Nonempty figure: revised_bifurcation/revised_bifurcation_J_B.pdf	17668	> 1024 bytes	not applicable
+PASS	Nonempty figure: revised_bifurcation/revised_bifurcation_delta.svg	254282	> 1024 bytes	not applicable
+PASS	Nonempty figure: revised_bifurcation/revised_bifurcation_delta.pdf	18393	> 1024 bytes	not applicable
+PASS	Nonempty figure: revised_bifurcation/revised_bifurcation_delta_I.svg	256439	> 1024 bytes	not applicable
+PASS	Nonempty figure: revised_bifurcation/revised_bifurcation_delta_I.pdf	19010	> 1024 bytes	not applicable
+PASS	Nonempty figure: revised_bifurcation/revised_bifurcation_delta_B.svg	254323	> 1024 bytes	not applicable
+PASS	Nonempty figure: revised_bifurcation/revised_bifurcation_delta_B.pdf	18407	> 1024 bytes	not applicable
+PASS	Reported Greek emigration, 2008	43044.0	43044	0.0
+PASS	Reported Greek emigration, 2011	106398.0	106398	0.0
+PASS	Reported Greek emigration, 2012	135073.0	135073	0.0
+PASS	Monthly Greece observation count	192	192	0.0
+PASS	Annual Greece observation count	16	16	0.0
+PASS	Baseline equilibrium count	3	3	0.0
+PASS	E1 F	0.19370318156	0.19370318156	5.0e-7
+PASS	E1 I	0.026064071083	0.026064071083	5.0e-7
+PASS	E1 B	0.780232747358	0.780232747358	5.0e-7
+PASS	E1 type	stable	stable	not applicable
+PASS	E1 first allocation eigenvalue	-1.02392645561	-1.02392645561	5.0e-8
+PASS	E1 second allocation eigenvalue	-0.0356920167475	-0.0356920167475	5.0e-8
+PASS	E1 full-Jacobian eigenvalue 1	-1.0239264556141896	-1.02392645561	5.0e-8
+PASS	E1 full-Jacobian eigenvalue 2	-0.03569201674621843	-0.0356920167475	5.0e-8
+PASS	E1 conservation eigenvalue	1.3616544800146218e-17	0.0	1.0e-7
+PASS	E2 F	0.253739042475	0.253739042475	5.0e-7
+PASS	E2 I	0.028406188281	0.028406188281	5.0e-7
+PASS	E2 B	0.717854769244	0.717854769244	5.0e-7
+PASS	E2 type	saddle	saddle	not applicable
+PASS	E2 first allocation eigenvalue	-1.00846316799	-1.00846316799	5.0e-8
+PASS	E2 second allocation eigenvalue	0.0259127210121	0.0259127210121	5.0e-8
+PASS	E2 full-Jacobian eigenvalue 1	-1.0084631679876754	-1.00846316799	5.0e-8
+PASS	E2 full-Jacobian eigenvalue 2	0.02591272101458796	0.0259127210121	5.0e-8
+PASS	E2 conservation eigenvalue	1.1281757440814881e-17	0.0	1.0e-7
+PASS	E3 F	0.752835999325	0.752835999325	5.0e-7
+PASS	E3 I	0.045980989924	0.045980989924	5.0e-7
+PASS	E3 B	0.201183010751	0.201183010751	5.0e-7
+PASS	E3 type	stable	stable	not applicable
+PASS	E3 first allocation eigenvalue	-0.957632454273	-0.957632454273	5.0e-8
+PASS	E3 second allocation eigenvalue	-0.0169639002166	-0.0169639002166	5.0e-8
+PASS	E3 full-Jacobian eigenvalue 1	-0.9576324542703185	-0.957632454273	5.0e-8
+PASS	E3 full-Jacobian eigenvalue 2	-0.016963900215916615	-0.0169639002166	5.0e-8
+PASS	E3 conservation eigenvalue	4.4001262844165246e-18	0.0	1.0e-7
+PASS	E1 effective formal payment rate	0.5162537816603946	0.5163	5.0e-5
+PASS	E3 effective formal payment rate	0.1328310549570703	0.1328	5.0e-5
+PASS	R fold count	2	2	0.0
+PASS	R continuation stability labels	true	true	not applicable
+PASS	R continuation residuals below 1e-8	1.32273e-17	< 1e-8	not applicable
+PASS	R fold 1 parameter	0.0973701714225	0.0973701714225	5.0e-7
+PASS	R fold 1 residual below 1e-8	3.46945e-18	< 1e-8	not applicable
+PASS	R fold 1 second derivative	0.3175241930497563	0.317524	5.0e-7
+PASS	R fold 1 parameter derivative	-1.000000000001	-1.0	1.0e-6
+PASS	R fold 1 negative trace	-1.0177973324854843	< 0	not applicable
+PASS	R fold 1 zero-eigenvalue count	2	2	0.0
+PASS	R fold 1 remaining eigenvalue negative	-1.0177973325099068	< 0	not applicable
+PASS	R fold 2 parameter	0.123539698207	0.123539698207	5.0e-7
+PASS	R fold 2 residual below 1e-8	5.20417e-18	< 1e-8	not applicable
+PASS	R fold 2 second derivative	-1.3891568506618768	-1.389157	5.0e-7
+PASS	R fold 2 parameter derivative	-1.000000000001	-1.0	1.0e-6
+PASS	R fold 2 negative trace	-0.9698656761531269	< 0	not applicable
+PASS	R fold 2 zero-eigenvalue count	2	2	0.0
+PASS	R fold 2 remaining eigenvalue negative	-0.969865676203487	< 0	not applicable
+PASS	J fold count	2	2	0.0
+PASS	J continuation stability labels	true	true	not applicable
+PASS	J continuation residuals below 1e-8	6.93889e-17	< 1e-8	not applicable
+PASS	J fold 1 parameter	0.239441141142	0.239441141142	5.0e-7
+PASS	J fold 1 residual below 1e-8	2.26792e-13	< 1e-8	not applicable
+PASS	J fold 1 second derivative	-1.445211972317395	-1.445212	5.0e-7
+PASS	J fold 1 parameter derivative	0.12089033009365924	0.1208903	1.0e-6
+PASS	J fold 1 negative trace	-0.3210908093419923	< 0	not applicable
+PASS	J fold 1 zero-eigenvalue count	2	2	0.0
+PASS	J fold 1 remaining eigenvalue negative	-0.3210908094006792	< 0	not applicable
+PASS	J fold 2 parameter	1.17959723206	1.17959723206	5.0e-7
+PASS	J fold 2 residual below 1e-8	1.73472e-18	< 1e-8	not applicable
+PASS	J fold 2 second derivative	0.3177770185880391	0.317777	5.0e-7
+PASS	J fold 2 parameter derivative	0.007363383616566048	0.00736338	1.0e-6
+PASS	J fold 2 negative trace	-1.2961696455298517	< 0	not applicable
+PASS	J fold 2 zero-eigenvalue count	2	2	0.0
+PASS	J fold 2 remaining eigenvalue negative	-1.2961696455560807	< 0	not applicable
+PASS	delta fold count	2	2	0.0
+PASS	delta continuation stability labels	true	true	not applicable
+PASS	delta continuation residuals below 1e-8	2.94903e-17	< 1e-8	not applicable
+PASS	delta fold 1 parameter	0.0233467001875	0.0233467001875	5.0e-7
+PASS	delta fold 1 residual below 1e-8	1.67678e-14	< 1e-8	not applicable
+PASS	delta fold 1 second derivative	0.3327708497646853	0.332771	5.0e-7
+PASS	delta fold 1 parameter derivative	-0.1013202986302475	-0.1013203	1.0e-6
+PASS	delta fold 1 negative trace	-0.9918119394389594	< 0	not applicable
+PASS	delta fold 1 zero-eigenvalue count	2	2	0.0
+PASS	delta fold 1 remaining eigenvalue negative	-0.991811939469172	< 0	not applicable
+PASS	delta fold 2 parameter	0.225372567127	0.225372567127	5.0e-7
+PASS	delta fold 2 residual below 1e-8	1.5917e-14	< 1e-8	not applicable
+PASS	delta fold 2 second derivative	-0.9335715256408861	-0.933572	5.0e-7
+PASS	delta fold 2 parameter derivative	-0.12134417484710447	-0.1213442	1.0e-6
+PASS	delta fold 2 negative trace	-1.1559117239681034	< 0	not applicable
+PASS	delta fold 2 zero-eigenvalue count	2	2	0.0
+PASS	delta fold 2 remaining eigenvalue negative	-1.1559117240161303	< 0	not applicable
+PASS	Lower revenue fold F	0.215440979291	0.2154409793	5.0e-10
+PASS	Lower revenue fold I	0.026935040483	0.0269350405	5.0e-10
+PASS	Lower revenue fold B	0.757623980226	0.7576239802	5.0e-10
+PASS	Lower revenue fold Jacobian entry 1	-0.03534702927196136	-0.0353470293	5.0e-9
+PASS	Lower revenue fold Jacobian entry 2	0.05858522184248906	0.0585852218	5.0e-9
+PASS	Lower revenue fold Jacobian entry 3	-0.0232381925705277	-0.0232381926	5.0e-9
+PASS	Lower revenue fold Jacobian entry 4	0.9	0.9	5.0e-9
+PASS	Lower revenue fold Jacobian entry 5	-0.9624503032059425	-0.9624503032	5.0e-9
+PASS	Lower revenue fold Jacobian entry 6	0.06245030320594253	0.0624503032	5.0e-9
+PASS	Lower revenue fold Jacobian entry 7	0.0	0.0	5.0e-9
+PASS	Lower revenue fold Jacobian entry 8	0.02	0.02	5.0e-9
+PASS	Lower revenue fold Jacobian entry 9	-0.02	-0.02	5.0e-9
+PASS	Lower revenue fold nonzero characteristic coefficient	-1.0177973324854843	-1.0177973325	5.0e-9
+PASS	hiring basin experiment J0	0.7	0.7	1.0e-10
+PASS	hiring basin experiment R0	0.1	0.1	1.0e-10
+PASS	hiring basin experiment delta	0.3	0.3	1.0e-10
+PASS	hiring basin experiment lambda	0.12	0.12	1.0e-10
+PASS	hiring basin experiment rho	0.05	0.05	1.0e-10
+PASS	hiring basin experiment duration	16.0	16.0	1.0e-10
+PASS	hiring basin experiment J_low	0.2	0.2	1.0e-10
+PASS	hiring basin experiment R_high	0.1	0.1	1.0e-10
+PASS	hiring basin crossing time	17.45629883	17.45629883	0.0005
+PASS	revenue basin experiment J0	0.5	0.5	1.0e-10
+PASS	revenue basin experiment R0	0.1	0.1	1.0e-10
+PASS	revenue basin experiment delta	0.2	0.2	1.0e-10
+PASS	revenue basin experiment lambda	0.12	0.12	1.0e-10
+PASS	revenue basin experiment rho	0.05	0.05	1.0e-10
+PASS	revenue basin experiment duration	16.0	16.0	1.0e-10
+PASS	revenue basin experiment J_low	0.5	0.5	1.0e-10
+PASS	revenue basin experiment R_high	0.18	0.18	1.0e-10
+PASS	revenue basin crossing time	15.69165039	15.69165039	0.0005
+PASS	combined basin experiment J0	0.7	0.7	1.0e-10
+PASS	combined basin experiment R0	0.08	0.08	1.0e-10
+PASS	combined basin experiment delta	0.1	0.1	1.0e-10
+PASS	combined basin experiment lambda	0.12	0.12	1.0e-10
+PASS	combined basin experiment rho	0.02	0.02	1.0e-10
+PASS	combined basin experiment duration	20.0	20.0	1.0e-10
+PASS	combined basin experiment J_low	0.1	0.1	1.0e-10
+PASS	combined basin experiment R_high	0.12	0.12	1.0e-10
+PASS	combined basin crossing time	21.34106445	21.34106445	0.0005
+PASS	Greece base calibration J0	0.27274047116491146	0.27274047116491146	5.0e-10
+PASS	Greece base calibration F0	0.7811031502829454	0.7811031502829454	5.0e-10
+PASS	Greece base calibration I0	0.13784173240287273	0.13784173240287273	5.0e-10
+PASS	Greece base calibration B0	0.08105511731418186	0.08105511731418186	5.0e-10
+PASS	Greece base calibration R0	0.13721132330958036	0.13721132330958036	5.0e-10
+PASS	Pre-crisis emigration target	0.008820454723822	0.008820454724	5.0e-13
+PASS	Greece baseline scalar-scan equilibrium count	1.0	1	0.0
+PASS	Greece baseline stability	stable	stable	not applicable
+PASS	low fitted aJ	0.95	0.95	5.0e-7
+PASS	low fitted bR	0.142909452413637	0.1429093869456388	5.0e-7
+PASS	low employment RMSE	5.959578131794013	5.959580627147626	0.0005
+PASS	low emigration RMSE	0.9463674594893171	0.9463668314216503	0.0005
+PASS	low combined fit convergence	true	true	not applicable
+PASS	base fitted aJ	0.7761145979923816	0.7761145979923816	5.0e-7
+PASS	base fitted bR	0.10500066633233585	0.10500066633233585	5.0e-7
+PASS	base employment RMSE	6.208855208446034	6.208855208446034	0.0005
+PASS	base emigration RMSE	0.8343276245776906	0.8343276245776906	0.0005
+PASS	base combined fit convergence	true	true	not applicable
+PASS	high fitted aJ	0.95	0.95	5.0e-7
+PASS	high fitted bR	0.4928585306531556	0.4928585306530707	5.0e-7
+PASS	high employment RMSE	8.225975085691262	8.22597508568707	0.0005
+PASS	high emigration RMSE	0.7631484554250505	0.7631484554117468	0.0005
+PASS	high combined fit convergence	true	true	not applicable
+PASS	No-crisis base employment RMSE	11.829103711974621	11.83	0.005
+PASS	No-crisis base emigration RMSE	1.7665698683439233	1.77	0.005
+PASS	Fitted holdout employment RMSE	7.654902005870995	7.65	0.005
+PASS	Fitted holdout emigration RMSE	0.8644591610425556	0.86	0.005
+PASS	Persistence holdout employment RMSE	2.8521413321346882	2.85	0.005
+PASS	Persistence holdout emigration RMSE	0.35700145488689167	0.36	0.005
+PASS	Greece informal-employment peak	0.2268655335239955	0.226866	5.0e-7
+PASS	Greece informal-employment peak year	2015.86	2015.86	1.0e-10
+PASS	Greece formal-employment trough	0.5754522120953958	0.575452	5.0e-7
+PASS	Greece formal-employment trough year	2016.39	2016.39	1.0e-10
+PASS	Greece abroad-share peak	0.20183880105479726	0.201839	5.0e-7
+PASS	Greece abroad-share peak year	2017.01	2017.01	1.0e-10
+PASS	Greece 2020 F	0.6360907038323047	0.636091	5.0e-7
+PASS	Greece 2020 I	0.1787272836873296	0.178727	5.0e-7
+PASS	Greece 2020 B	0.18518201248036578	0.185182	5.0e-7
+PASS	Greece 2020 formal-share gap, percentage points	14.501244645064071	14.5	0.005
+PASS	Greece 2020 abroad-share gap, percentage points	10.412689516618393	10.41	0.005
