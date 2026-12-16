@@ -221,7 +221,7 @@ function scenario_figure(result)
     vline!(state_panel, [SWITCH_START + spec.duration]; color = :gray40, linestyle = :dash, linewidth = 1.0, label = "Recovery")
     input_panel = plot(
         xlabel = "Time (years)",
-        ylabel = "Input rate",
+        ylabel = "Input value",
         xlims = (0, SWITCH_HORIZON),
         legend = :topright,
         left_margin = 14 * Plots.mm,
@@ -318,7 +318,10 @@ summary_figure = switching_summary_figure(results)
 savefig(summary_figure, joinpath(results_directory, "revised_basin_switching.svg"))
 for result in results
     figure = scenario_figure(result)
-    savefig(figure, joinpath(results_directory, "revised_basin_$(result.spec.name).svg"))
+    basename = "revised_basin_$(result.spec.name)"
+    savefig(figure, joinpath(results_directory, "$(basename).svg"))
+    savefig(figure, joinpath(results_directory, "$(basename).pdf"))
+    savefig(figure, joinpath(results_directory, "$(basename).png"))
 end
 open(joinpath(results_directory, "revised_basin_switching_summary.csv"), "w") do io
     println(io, "scenario,J0,R0,delta,lambda,rho,duration,J_low,R_high,recovery_F,recovery_I,recovery_B,final_F,final_I,final_B,min_net_wage,crossing_time,shocked_equilibrium_count,final_distance_low,control_distance_high")

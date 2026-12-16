@@ -1,45 +1,46 @@
 Paper reproduction verification
 Julia version: 1.13.4
 Architecture: aarch64
-Checks passed: 201
+Checks passed: 205
 Checks failed: 0
 
 status	check	actual	expected	tolerance
-PASS	Nonempty figure: greek_emigration_series.pdf	7679	> 1024 bytes	not applicable
-PASS	Nonempty figure: greek_emigration_series.svg	24014	> 1024 bytes	not applicable
-PASS	Nonempty figure: greek_emigration_series.png	31955	> 1024 bytes	not applicable
+PASS	Nonempty figure: greek_emigration_series.pdf	7770	> 1024 bytes	not applicable
+PASS	Nonempty figure: greek_emigration_series.svg	23958	> 1024 bytes	not applicable
+PASS	Nonempty figure: greek_emigration_series.png	31030	> 1024 bytes	not applicable
 PASS	Nonempty figure: revised_bifurcation/revised_FI_phase_planes.pdf	68404	> 1024 bytes	not applicable
 PASS	Nonempty figure: revised_bifurcation/revised_FI_phase_planes.svg	830189	> 1024 bytes	not applicable
 PASS	Nonempty figure: revised_bifurcation/revised_FI_phase_planes.png	203706	> 1024 bytes	not applicable
 PASS	Nonempty figure: revised_bifurcation/revised_FB_phase_planes.pdf	80040	> 1024 bytes	not applicable
 PASS	Nonempty figure: revised_bifurcation/revised_FB_phase_planes.svg	923454	> 1024 bytes	not applicable
 PASS	Nonempty figure: revised_bifurcation/revised_FB_phase_planes.png	233073	> 1024 bytes	not applicable
-PASS	Nonempty figure: revised_bifurcation/revised_solution.pdf	67025	> 1024 bytes	not applicable
-PASS	Nonempty figure: revised_bifurcation/revised_solution.svg	227183	> 1024 bytes	not applicable
-PASS	Nonempty figure: greece_base_fitted_outcomes.pdf	27566	> 1024 bytes	not applicable
-PASS	Nonempty figure: greece_base_fitted_outcomes.svg	126824	> 1024 bytes	not applicable
+PASS	Nonempty figure: revised_bifurcation/revised_basin_combined.pdf	78132	> 1024 bytes	not applicable
+PASS	Nonempty figure: revised_bifurcation/revised_basin_combined.svg	374665	> 1024 bytes	not applicable
+PASS	Nonempty figure: revised_bifurcation/revised_basin_combined.png	49406	> 1024 bytes	not applicable
+PASS	Nonempty figure: greece_base_fitted_outcomes.pdf	27780	> 1024 bytes	not applicable
+PASS	Nonempty figure: greece_base_fitted_outcomes.svg	128094	> 1024 bytes	not applicable
 PASS	Nonempty figure: greece_base_fitted_FI_phase_plane.pdf	21579	> 1024 bytes	not applicable
 PASS	Nonempty figure: greece_base_fitted_FI_phase_plane.svg	193129	> 1024 bytes	not applicable
 PASS	Nonempty figure: greece_base_fitted_FB_phase_plane.pdf	24720	> 1024 bytes	not applicable
 PASS	Nonempty figure: greece_base_fitted_FB_phase_plane.svg	241621	> 1024 bytes	not applicable
-PASS	Nonempty figure: revised_bifurcation/revised_bifurcation_R.svg	140418	> 1024 bytes	not applicable
-PASS	Nonempty figure: revised_bifurcation/revised_bifurcation_R.pdf	12564	> 1024 bytes	not applicable
-PASS	Nonempty figure: revised_bifurcation/revised_bifurcation_R_I.svg	139418	> 1024 bytes	not applicable
-PASS	Nonempty figure: revised_bifurcation/revised_bifurcation_R_I.pdf	12461	> 1024 bytes	not applicable
-PASS	Nonempty figure: revised_bifurcation/revised_bifurcation_R_B.svg	140425	> 1024 bytes	not applicable
-PASS	Nonempty figure: revised_bifurcation/revised_bifurcation_R_B.pdf	12605	> 1024 bytes	not applicable
-PASS	Nonempty figure: revised_bifurcation/revised_bifurcation_J.svg	249705	> 1024 bytes	not applicable
-PASS	Nonempty figure: revised_bifurcation/revised_bifurcation_J.pdf	17710	> 1024 bytes	not applicable
-PASS	Nonempty figure: revised_bifurcation/revised_bifurcation_J_I.svg	250833	> 1024 bytes	not applicable
-PASS	Nonempty figure: revised_bifurcation/revised_bifurcation_J_I.pdf	18425	> 1024 bytes	not applicable
-PASS	Nonempty figure: revised_bifurcation/revised_bifurcation_J_B.svg	249848	> 1024 bytes	not applicable
-PASS	Nonempty figure: revised_bifurcation/revised_bifurcation_J_B.pdf	17668	> 1024 bytes	not applicable
-PASS	Nonempty figure: revised_bifurcation/revised_bifurcation_delta.svg	254282	> 1024 bytes	not applicable
-PASS	Nonempty figure: revised_bifurcation/revised_bifurcation_delta.pdf	18393	> 1024 bytes	not applicable
-PASS	Nonempty figure: revised_bifurcation/revised_bifurcation_delta_I.svg	256439	> 1024 bytes	not applicable
-PASS	Nonempty figure: revised_bifurcation/revised_bifurcation_delta_I.pdf	19010	> 1024 bytes	not applicable
-PASS	Nonempty figure: revised_bifurcation/revised_bifurcation_delta_B.svg	254323	> 1024 bytes	not applicable
-PASS	Nonempty figure: revised_bifurcation/revised_bifurcation_delta_B.pdf	18407	> 1024 bytes	not applicable
+PASS	Nonempty figure: revised_bifurcation/revised_bifurcation_R.svg	213153	> 1024 bytes	not applicable
+PASS	Nonempty figure: revised_bifurcation/revised_bifurcation_R.pdf	29626	> 1024 bytes	not applicable
+PASS	Nonempty figure: revised_bifurcation/revised_bifurcation_R_I.svg	213822	> 1024 bytes	not applicable
+PASS	Nonempty figure: revised_bifurcation/revised_bifurcation_R_I.pdf	29911	> 1024 bytes	not applicable
+PASS	Nonempty figure: revised_bifurcation/revised_bifurcation_R_B.svg	214792	> 1024 bytes	not applicable
+PASS	Nonempty figure: revised_bifurcation/revised_bifurcation_R_B.pdf	29892	> 1024 bytes	not applicable
+PASS	Nonempty figure: revised_bifurcation/revised_bifurcation_J.svg	309425	> 1024 bytes	not applicable
+PASS	Nonempty figure: revised_bifurcation/revised_bifurcation_J.pdf	31791	> 1024 bytes	not applicable
+PASS	Nonempty figure: revised_bifurcation/revised_bifurcation_J_I.svg	315847	> 1024 bytes	not applicable
+PASS	Nonempty figure: revised_bifurcation/revised_bifurcation_J_I.pdf	33665	> 1024 bytes	not applicable
+PASS	Nonempty figure: revised_bifurcation/revised_bifurcation_J_B.svg	311112	> 1024 bytes	not applicable
+PASS	Nonempty figure: revised_bifurcation/revised_bifurcation_J_B.pdf	32169	> 1024 bytes	not applicable
+PASS	Nonempty figure: revised_bifurcation/revised_bifurcation_delta.svg	321672	> 1024 bytes	not applicable
+PASS	Nonempty figure: revised_bifurcation/revised_bifurcation_delta.pdf	34487	> 1024 bytes	not applicable
+PASS	Nonempty figure: revised_bifurcation/revised_bifurcation_delta_I.svg	331073	> 1024 bytes	not applicable
+PASS	Nonempty figure: revised_bifurcation/revised_bifurcation_delta_I.pdf	36490	> 1024 bytes	not applicable
+PASS	Nonempty figure: revised_bifurcation/revised_bifurcation_delta_B.svg	323392	> 1024 bytes	not applicable
+PASS	Nonempty figure: revised_bifurcation/revised_bifurcation_delta_B.pdf	34841	> 1024 bytes	not applicable
 PASS	Reported Greek emigration, 2008	43044.0	43044	0.0
 PASS	Reported Greek emigration, 2011	106398.0	106398	0.0
 PASS	Reported Greek emigration, 2012	135073.0	135073	0.0
@@ -148,6 +149,7 @@ PASS	hiring basin experiment duration	16.0	16.0	1.0e-10
 PASS	hiring basin experiment J_low	0.2	0.2	1.0e-10
 PASS	hiring basin experiment R_high	0.1	0.1	1.0e-10
 PASS	hiring basin crossing time	17.45629883	17.45629883	0.0005
+PASS	hiring disturbed-plateau equilibrium count	1.0	1	0.0
 PASS	revenue basin experiment J0	0.5	0.5	1.0e-10
 PASS	revenue basin experiment R0	0.1	0.1	1.0e-10
 PASS	revenue basin experiment delta	0.2	0.2	1.0e-10
@@ -157,6 +159,7 @@ PASS	revenue basin experiment duration	16.0	16.0	1.0e-10
 PASS	revenue basin experiment J_low	0.5	0.5	1.0e-10
 PASS	revenue basin experiment R_high	0.18	0.18	1.0e-10
 PASS	revenue basin crossing time	15.69165039	15.69165039	0.0005
+PASS	revenue disturbed-plateau equilibrium count	1.0	1	0.0
 PASS	combined basin experiment J0	0.7	0.7	1.0e-10
 PASS	combined basin experiment R0	0.08	0.08	1.0e-10
 PASS	combined basin experiment delta	0.1	0.1	1.0e-10
@@ -166,6 +169,7 @@ PASS	combined basin experiment duration	20.0	20.0	1.0e-10
 PASS	combined basin experiment J_low	0.1	0.1	1.0e-10
 PASS	combined basin experiment R_high	0.12	0.12	1.0e-10
 PASS	combined basin crossing time	21.34106445	21.34106445	0.0005
+PASS	combined disturbed-plateau equilibrium count	1.0	1	0.0
 PASS	Greece base calibration J0	0.27274047116491146	0.27274047116491146	5.0e-10
 PASS	Greece base calibration F0	0.7811031502829454	0.7811031502829454	5.0e-10
 PASS	Greece base calibration I0	0.13784173240287273	0.13784173240287273	5.0e-10

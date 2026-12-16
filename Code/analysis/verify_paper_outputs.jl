@@ -62,8 +62,9 @@ function verify_figures()
         "revised_bifurcation/revised_FB_phase_planes.pdf",
         "revised_bifurcation/revised_FB_phase_planes.svg",
         "revised_bifurcation/revised_FB_phase_planes.png",
-        "revised_bifurcation/revised_solution.pdf",
-        "revised_bifurcation/revised_solution.svg",
+        "revised_bifurcation/revised_basin_combined.pdf",
+        "revised_bifurcation/revised_basin_combined.svg",
+        "revised_bifurcation/revised_basin_combined.png",
         "greece_base_fitted_outcomes.pdf",
         "greece_base_fitted_outcomes.svg",
         "greece_base_fitted_FI_phase_plane.pdf",
@@ -196,6 +197,7 @@ function verify_basin_switching()
             check_close("$(target.name) basin experiment $field", number(row, String(field)), getproperty(target, field); atol = 1e-10)
         end
         check_close("$(target.name) basin crossing time", number(row, "crossing_time"), target.crossing; atol = 5e-4)
+        check_close("$(target.name) disturbed-plateau equilibrium count", number(row, "shocked_equilibrium_count"), 1; atol = 0.0)
     end
 end
 

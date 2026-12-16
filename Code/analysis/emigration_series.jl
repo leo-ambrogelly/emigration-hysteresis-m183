@@ -19,14 +19,14 @@ function main()
         xlabel = "Year",
         ylabel = "Gross emigration (thousands)",
         xlims = (2003.6, 2019.4),
-        ylims = (0, 150),
+        ylims = (0, 160),
         xticks = [2004, 2008, 2012, 2016, 2019],
         yticks = 0:50:150,
         legend = false,
-        size = (1320, 570),
+        size = (1000, 430),
         fontfamily = "Helvetica",
-        guidefontsize = 11,
-        tickfontsize = 10,
+        guidefontsize = 14,
+        tickfontsize = 13,
         framestyle = :axes,
         grid = :y,
         gridalpha = 0.22,
@@ -40,9 +40,9 @@ function main()
     vspan!(panel, [2010, 2013]; color = "#E9ECEB", alpha = 0.75, label = "")
     plot!(panel, years, emigration; color = color, linewidth = 2.0, fillrange = 0.0, fillalpha = 0.07, label = "")
     scatter!(panel, years, emigration; color = color, markersize = 4.0, markerstrokecolor = color, label = "")
-    annotate!(panel, 2007.7, 50.0, text("43,044", 9, :black))
-    annotate!(panel, 2011.7, 143.0, text("135,073", 9, :black))
-    annotate!(panel, 2011.5, 13.0, text("Crisis years", 8, "#596361"))
+    annotate!(panel, 2007.7, 50.0, text("43,044", 12, :black))
+    annotate!(panel, 2011.7, 143.0, text("135,073", 12, :black))
+    annotate!(panel, 2011.5, 13.0, text("Crisis years", 11, "#596361"))
     mkpath(EMIGRATION_RESULTS)
     savefig(panel, joinpath(EMIGRATION_RESULTS, "greek_emigration_series.pdf"))
     savefig(panel, joinpath(EMIGRATION_RESULTS, "greek_emigration_series.svg"))

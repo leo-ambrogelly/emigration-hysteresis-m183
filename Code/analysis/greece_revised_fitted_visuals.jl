@@ -89,7 +89,7 @@ function make_outcomes_figure(visual)
             top_margin = 3 * Plots.mm,
             bottom_margin = index == 3 ? 9 * Plots.mm : 1 * Plots.mm,
         )
-        vspan!(panel, disturbance_years; color = :gray, alpha = 0.14,
+        vspan!(panel, collect(disturbance_years); color = "#7A7A7A", fillalpha = 0.18, linealpha = 0.0,
             label = index == 1 ? "Disturbance window" : "")
         vline!(panel, disturbance_years; color = :gray60, linestyle = :dot, linewidth = 0.8, label = "")
         hline!(panel, [baseline_value]; color = :gray45, linestyle = :dash, linewidth = 1.3,

@@ -66,7 +66,7 @@ const BIFURCATION_CONFIGS = (
 )
 gr()
 default(
-    fontfamily = "Helvetica",
+    fontfamily = "DejaVu Sans",
     framestyle = :box,
     guidefontsize = 12,
     tickfontsize = 10,
@@ -237,11 +237,11 @@ function bifurcation_diagram(parameters, config, results_directory, scan_results
         yticks = state_yticks(config, state),
         legend = state_legend(config, state),
         legend_background_color = :white,
-        size = (1300, 850),
+        size = (1300, 650),
         left_margin = 14 * Plots.mm,
         right_margin = 8 * Plots.mm,
-        top_margin = 7 * Plots.mm,
-        bottom_margin = 12 * Plots.mm,
+        top_margin = 5 * Plots.mm,
+        bottom_margin = 10 * Plots.mm,
     )
     add_multistable_shading!(panel, scan_results)
     add_equilibrium_branches!(panel, scan_results, state)
